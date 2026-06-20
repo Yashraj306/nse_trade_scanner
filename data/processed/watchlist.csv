@@ -1,0 +1,3 @@
+Ticker,Signal,Confidence,TechnicalScore,TrendScore,TrendSignal,Breakout,Entry,StopLoss,Target1,Target2,RiskReward,PCR,OI_Signal,Support,Resistance,MaxPain,BestStrike,Strategy
+TRENT.NS,BUY,83.5,100.0,100.0,STRONG BULLISH,True,3205.8,3141.68,3301.97,3366.09,1.5,1.0,Neutral,3141.68,3301.97,3200,3150 CE,ITM Call Buy
+INDUSINDBK.NS,BUY,79.5,100.0,80.0,STRONG BULLISH,True,947.45,928.5,975.87,994.82,1.5,1.0,Neutral,928.5,975.87,950,900 CE,ITM Call Buy
